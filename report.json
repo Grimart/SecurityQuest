@@ -1,0 +1,1 @@
+{"top_secret":[{"id":100016,"name":"Стена: 200,00 мм"},{"id":100017,"name":"Стена: 200,00 мм"},{"id":100019,"name":"Стена: 200,00 мм"},{"id":100021,"name":"Стена: 200,00 мм"}],"vulnerable_objects":[{"id":100016,"issue":"Missing Encryption","name":"Стена: 200,00 мм"},{"id":100017,"issue":"Missing Encryption","name":"Стена: 200,00 мм"}]}
